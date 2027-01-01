@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="bSoft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="bMed" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="bBig" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="bTiny" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+      <stop offset="52%" stop-color="#02060d" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#02050c" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0a202b"/><stop offset="35%" stop-color="#1d4c4f"/><stop offset="70%" stop-color="#4d7d74"/><stop offset="100%" stop-color="#e8bd97"/></linearGradient><linearGradient id="seaGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1c4d4d"/><stop offset="38%" stop-color="#0d2b30"/><stop offset="100%" stop-color="#041217"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyGrad)"/>
+  <circle cx="400" cy="174" r="144.4" fill="#b5e8d8" opacity="0.22" filter="url(#bBig)"/><circle cx="400" cy="174" r="79.8" fill="#b5e8d8" opacity="0.34" filter="url(#bMed)"/><circle cx="400" cy="174" r="47.5" fill="#ffd29e" opacity="0.5" filter="url(#bSoft)"/><circle cx="400" cy="174" r="38" fill="#fff5dc"/>
+       <g opacity="0.4" filter="url(#bSoft)"><ellipse cx="130" cy="124.5" rx="144" ry="15.4" fill="#f5caa4" opacity="0.28"/><ellipse cx="-15.1" cy="135.4" rx="49" ry="22.5" fill="#366664"/><ellipse cx="38.8" cy="126.7" rx="43" ry="39.9" fill="#366664"/><ellipse cx="72.7" cy="129.7" rx="70.4" ry="43" fill="#366664"/><ellipse cx="127.7" cy="124" rx="45.8" ry="52.2" fill="#366664"/><ellipse cx="152.7" cy="128" rx="56.1" ry="55.8" fill="#366664"/><ellipse cx="173.8" cy="127.2" rx="68.3" ry="45.8" fill="#366664"/><ellipse cx="235.8" cy="129.9" rx="46.1" ry="32.4" fill="#366664"/><ellipse cx="291.4" cy="140.1" rx="66.3" ry="24.5" fill="#366664"/></g>
+       <g opacity="0.4" filter="url(#bSoft)"><ellipse cx="660" cy="136.5" rx="153.6" ry="15.4" fill="#f5caa4" opacity="0.28"/><ellipse cx="511.1" cy="144.5" rx="77" ry="25.1" fill="#366361"/><ellipse cx="554.7" cy="145.4" rx="74.1" ry="39.8" fill="#366361"/><ellipse cx="587.9" cy="140.3" rx="49.1" ry="46" fill="#366361"/><ellipse cx="653.8" cy="132.7" rx="47.7" ry="52.8" fill="#366361"/><ellipse cx="673" cy="132.6" rx="77.8" ry="48.7" fill="#366361"/><ellipse cx="746.4" cy="138" rx="60.5" ry="47.1" fill="#366361"/><ellipse cx="779.7" cy="146.6" rx="70.1" ry="33.1" fill="#366361"/><ellipse cx="808.6" cy="151.5" rx="74" ry="27.3" fill="#366361"/></g>
+       <!-- Dramatic steep misty jungle canyon crags -->
+       <path d="M-20 374 L-20 120 L118 142 L206 232 L258 374 Z" fill="#132b2d"/>
+       <path d="M820 374 L820 108 L684 134 L590 228 L536 374 Z" fill="#112628"/>
+       <path d="M236 374 L286 196 Q400 162 516 198 L568 374 Z" fill="#193636"/>
+       <!-- Flowing canyon waterfall ribbons -->
+       <path d="M202 232 L212 368 M594 228 L584 368" stroke="#c7f2eb" stroke-width="6" opacity="0.38" stroke-linecap="round"/>
+       <rect x="0" y="366" width="800" height="134" fill="url(#seaGrad)"/><ellipse cx="400" cy="416.9" rx="150" ry="69.7" fill="#ffc89e" opacity="0.22" filter="url(#bMed)"/><rect x="372.3" y="370" width="35.8" height="1.1" rx="0.6" fill="#ffc89e" opacity="0.4"/><rect x="390.1" y="371.6" width="31.8" height="1.2" rx="0.6" fill="#ffc89e" opacity="0.4"/><rect x="394" y="374.2" width="34.6" height="1.4" rx="0.7" fill="#ffc89e" opacity="0.3"/><rect x="367.3" y="377.4" width="47" height="1.5" rx="0.8" fill="#ffc89e" opacity="0.3"/><rect x="372.3" y="381" width="61.8" height="1.6" rx="0.8" fill="#ffc89e" opacity="0.3"/><rect x="372.6" y="384.9" width="45.8" height="1.7" rx="0.8" fill="#ffc89e" opacity="0.5"/><rect x="346.2" y="389.2" width="101.7" height="1.9" rx="0.9" fill="#ffc89e" opacity="0.4"/><rect x="368.7" y="393.7" width="72.4" height="2" rx="1" fill="#ffc89e" opacity="0.5"/><rect x="375.9" y="398.5" width="62.1" height="2.1" rx="1.1" fill="#ffc89e" opacity="0.3"/><rect x="349.7" y="403.6" width="127.5" height="2.3" rx="1.1" fill="#ffc89e" opacity="0.4"/><rect x="322.8" y="408.8" width="128.4" height="2.4" rx="1.2" fill="#ffc89e" opacity="0.3"/><rect x="357.2" y="414.3" width="108.4" height="2.5" rx="1.3" fill="#ffc89e" opacity="0.4"/><rect x="352.1" y="419.9" width="89" height="2.7" rx="1.4" fill="#ffc89e" opacity="0.2"/><rect x="321" y="425.8" width="115.2" height="2.8" rx="1.4" fill="#ffc89e" opacity="0.3"/><rect x="325.1" y="431.8" width="151.8" height="2.9" rx="1.4" fill="#ffc89e" opacity="0.2"/><rect x="330.4" y="438" width="137.9" height="3" rx="1.5" fill="#ffc89e" opacity="0.2"/><rect x="331.1" y="444.3" width="119.1" height="3.2" rx="1.6" fill="#ffc89e" opacity="0.3"/><rect x="351.2" y="450.8" width="143.6" height="3.3" rx="1.6" fill="#ffc89e" opacity="0.3"/><rect x="300.8" y="457.4" width="147.4" height="3.4" rx="1.7" fill="#ffc89e" opacity="0.2"/><rect x="294.4" y="464.2" width="206.5" height="3.6" rx="1.8" fill="#ffc89e" opacity="0.3"/><rect x="315.7" y="471.1" width="221.6" height="3.7" rx="1.9" fill="#ffc89e" opacity="0.2"/><rect x="287.7" y="478.1" width="222" height="3.8" rx="1.9" fill="#ffc89e" opacity="0.2"/><rect x="321" y="485.3" width="221.6" height="3.9" rx="1.9" fill="#ffc89e" opacity="0.2"/><rect x="333" y="492.6" width="140.8" height="4.1" rx="2" fill="#ffc89e" opacity="0.3"/><path d="M621.5 378 Q693.6 376.2 765.8 378" fill="none" stroke="#a6ded6" stroke-width="0.8" stroke-linecap="round" opacity="0.1"/><path d="M599.5 381.2 Q661.5 379.1 723.6 381.2" fill="none" stroke="#a6ded6" stroke-width="0.9" stroke-linecap="round" opacity="0.1"/><path d="M450.6 386 Q523.6 383.6 596.7 386" fill="none" stroke="#a6ded6" stroke-width="1" stroke-linecap="round" opacity="0.1"/><path d="M5.8 391.6 Q54 389 102.3 391.6" fill="none" stroke="#a6ded6" stroke-width="1" stroke-linecap="round" opacity="0.1"/><path d="M267.1 397.9 Q356.1 395 445 397.9" fill="none" stroke="#a6ded6" stroke-width="1.1" stroke-linecap="round" opacity="0.1"/><path d="M234.9 404.7 Q324.5 401.5 414.1 404.7" fill="none" stroke="#a6ded6" stroke-width="1.2" stroke-linecap="round" opacity="0.1"/><path d="M-20.7 412 Q59.9 408.5 140.5 412" fill="none" stroke="#a6ded6" stroke-width="1.3" stroke-linecap="round" opacity="0.1"/><path d="M396.4 419.6 Q495.5 415.8 594.7 419.6" fill="none" stroke="#a6ded6" stroke-width="1.4" stroke-linecap="round" opacity="0.1"/><path d="M555.8 427.7 Q633.4 423.7 711 427.7" fill="none" stroke="#a6ded6" stroke-width="1.5" stroke-linecap="round" opacity="0.2"/><path d="M26.9 436 Q102.5 431.7 178.1 436" fill="none" stroke="#a6ded6" stroke-width="1.5" stroke-linecap="round" opacity="0.2"/><path d="M242.3 444.7 Q354.1 440.1 465.8 444.7" fill="none" stroke="#a6ded6" stroke-width="1.6" stroke-linecap="round" opacity="0.2"/><path d="M472 453.6 Q567.5 448.7 663 453.6" fill="none" stroke="#a6ded6" stroke-width="1.7" stroke-linecap="round" opacity="0.2"/><path d="M306.9 462.8 Q422.2 457.6 537.5 462.8" fill="none" stroke="#a6ded6" stroke-width="1.8" stroke-linecap="round" opacity="0.2"/><path d="M74.5 472.3 Q183 466.8 291.5 472.3" fill="none" stroke="#a6ded6" stroke-width="1.9" stroke-linecap="round" opacity="0.2"/><path d="M620.3 482 Q720.6 476.3 821 482" fill="none" stroke="#a6ded6" stroke-width="1.9" stroke-linecap="round" opacity="0.2"/><path d="M282.9 491.9 Q406.9 485.9 530.9 491.9" fill="none" stroke="#a6ded6" stroke-width="2" stroke-linecap="round" opacity="0.2"/><path d="M-10 510 L-10 464 Q110 450 230 466 T490 458 T810 468 L810 510 Z" fill="#041217" opacity="0.58"/><path d="M-10 510 L-10 478 Q160 462 340 480 T700 472 T810 484 L810 510 Z" fill="#03070e" opacity="0.5"/>
+       <!-- Tiered secluded Kuja temple roofs nestled into mountain gorge -->
+       
+      <g transform="translate(400,186) scale(1.05)" fill="#0d1e24">
+        <rect x="-26" y="18" width="52" height="26"/>
+        <path d="M-38 20 Q0 -4 38 20 L28 24 Q0 8 -28 24 Z"/>
+        <rect x="-18" y="-2" width="36" height="18"/>
+        <path d="M-30 0 Q0 -26 30 0 L22 4 Q0 -14 -22 4 Z"/>
+        <line x1="0" y1="-16" x2="0" y2="-32" stroke="#0d1e24" stroke-width="2.5"/>
+        <rect x="-14" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+        <rect x="6" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+      </g>
+       
+      <g transform="translate(314,246) scale(0.72)" fill="#0d1e24">
+        <rect x="-26" y="18" width="52" height="26"/>
+        <path d="M-38 20 Q0 -4 38 20 L28 24 Q0 8 -28 24 Z"/>
+        <rect x="-18" y="-2" width="36" height="18"/>
+        <path d="M-30 0 Q0 -26 30 0 L22 4 Q0 -14 -22 4 Z"/>
+        <line x1="0" y1="-16" x2="0" y2="-32" stroke="#0d1e24" stroke-width="2.5"/>
+        <rect x="-14" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+        <rect x="6" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+      </g>
+       
+      <g transform="translate(486,250) scale(0.7)" fill="#0d1e24">
+        <rect x="-26" y="18" width="52" height="26"/>
+        <path d="M-38 20 Q0 -4 38 20 L28 24 Q0 8 -28 24 Z"/>
+        <rect x="-18" y="-2" width="36" height="18"/>
+        <path d="M-30 0 Q0 -26 30 0 L22 4 Q0 -14 -22 4 Z"/>
+        <line x1="0" y1="-16" x2="0" y2="-32" stroke="#0d1e24" stroke-width="2.5"/>
+        <rect x="-14" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+        <rect x="6" y="26" width="8" height="12" rx="3" fill="#ffd98a" opacity="0.88"/>
+      </g>
+       <!-- Hanging lantern bridge spanning the gorge -->
+       <path d="M180 232 Q400 288 618 228" fill="none" stroke="#0d1e24" stroke-width="3"/>
+       <g>
+    <circle cx="245" cy="250" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="245" cy="250" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="245" cy="250" r="2.4" fill="#fff2c8"/>
+  </g><g>
+    <circle cx="302" cy="257.9" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="302" cy="257.9" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="302" cy="257.9" r="2.4" fill="#fff2c8"/>
+  </g><g>
+    <circle cx="360" cy="263" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="360" cy="263" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="360" cy="263" r="2.4" fill="#fff2c8"/>
+  </g><g>
+    <circle cx="440" cy="263.6" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="440" cy="263.6" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="440" cy="263.6" r="2.4" fill="#fff2c8"/>
+  </g><g>
+    <circle cx="498" cy="259.5" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="498" cy="259.5" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="498" cy="259.5" r="2.4" fill="#fff2c8"/>
+  </g><g>
+    <circle cx="556" cy="252" r="9.1" fill="#ffd080" opacity="0.24" filter="url(#bSoft)"/>
+    <circle cx="556" cy="252" r="4.3" fill="#ffd080" opacity="0.45" filter="url(#bTiny)"/>
+    <circle cx="556" cy="252" r="2.4" fill="#fff2c8"/>
+  </g>
+       <rect x="-40" y="340.4" width="880" height="54" fill="#c4e3d7" opacity="0.2" filter="url(#bMed)"/><ellipse cx="-8.7" cy="367.4" rx="141.8" ry="24.9" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/><ellipse cx="133.4" cy="368.2" rx="166.9" ry="23.9" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/><ellipse cx="305" cy="364.7" rx="135.6" ry="38.7" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/><ellipse cx="458.2" cy="364.2" rx="189.2" ry="21.7" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/><ellipse cx="609.7" cy="357" rx="178.9" ry="37.2" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/><ellipse cx="748.6" cy="366" rx="144.7" ry="31.3" fill="#c4e3d7" opacity="0.3" filter="url(#bMed)"/>
+       <circle cx="427.7" cy="143.4" r="4.2" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="427.7" cy="143.4" r="1.3" fill="#fff0c4" opacity="0.5"/><circle cx="562.5" cy="195.7" r="5.4" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="562.5" cy="195.7" r="1.7" fill="#fff0c4" opacity="0.6"/><circle cx="434.3" cy="189" r="6.1" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="434.3" cy="189" r="1.9" fill="#fff0c4" opacity="0.6"/><circle cx="352.6" cy="273" r="5.4" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="352.6" cy="273" r="1.7" fill="#fff0c4" opacity="0.4"/><circle cx="328.2" cy="165.6" r="3.2" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="328.2" cy="165.6" r="1" fill="#fff0c4" opacity="0.4"/><circle cx="279.4" cy="309.2" r="4.2" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="279.4" cy="309.2" r="1.3" fill="#fff0c4" opacity="0.4"/><circle cx="294.6" cy="274.3" r="6.1" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="294.6" cy="274.3" r="1.9" fill="#fff0c4" opacity="0.4"/><circle cx="329.5" cy="269.8" r="6.1" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="329.5" cy="269.8" r="1.9" fill="#fff0c4" opacity="0.3"/><circle cx="494.2" cy="305" r="3.8" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="494.2" cy="305" r="1.2" fill="#fff0c4" opacity="0.6"/><circle cx="269.7" cy="237.8" r="4.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="269.7" cy="237.8" r="1.5" fill="#fff0c4" opacity="0.4"/><circle cx="520.5" cy="269.3" r="5.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="520.5" cy="269.3" r="1.8" fill="#fff0c4" opacity="0.4"/><circle cx="570.8" cy="338.7" r="3.5" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="570.8" cy="338.7" r="1.1" fill="#fff0c4" opacity="0.5"/><circle cx="296.1" cy="161.5" r="5.1" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="296.1" cy="161.5" r="1.6" fill="#fff0c4" opacity="0.4"/><circle cx="325.9" cy="296.4" r="3.2" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="325.9" cy="296.4" r="1" fill="#fff0c4" opacity="0.6"/><circle cx="298.5" cy="174.8" r="4.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="298.5" cy="174.8" r="1.5" fill="#fff0c4" opacity="0.5"/><circle cx="546.4" cy="222.3" r="3.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="546.4" cy="222.3" r="1.2" fill="#fff0c4" opacity="0.4"/><circle cx="443.7" cy="281.8" r="5.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="443.7" cy="281.8" r="1.8" fill="#fff0c4" opacity="0.4"/><circle cx="397.3" cy="171" r="2.9" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="397.3" cy="171" r="0.9" fill="#fff0c4" opacity="0.6"/><circle cx="574.1" cy="345.3" r="5.8" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="574.1" cy="345.3" r="1.8" fill="#fff0c4" opacity="0.5"/><circle cx="196.4" cy="194.9" r="5.4" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="196.4" cy="194.9" r="1.7" fill="#fff0c4" opacity="0.3"/><circle cx="534" cy="142.3" r="6.1" fill="#fff0c4" opacity="0.2" filter="url(#bTiny)"/><circle cx="534" cy="142.3" r="1.9" fill="#fff0c4" opacity="0.6"/><circle cx="322.5" cy="170" r="3.5" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="322.5" cy="170" r="1.1" fill="#fff0c4" opacity="0.4"/><circle cx="543.6" cy="263.3" r="4.2" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="543.6" cy="263.3" r="1.3" fill="#fff0c4" opacity="0.5"/><circle cx="211.3" cy="200.5" r="5.4" fill="#fff0c4" opacity="0.1" filter="url(#bTiny)"/><circle cx="211.3" cy="200.5" r="1.7" fill="#fff0c4" opacity="0.3"/>
+  <rect width="800" height="500" fill="url(#vignette)" pointer-events="none"/>
+</svg>

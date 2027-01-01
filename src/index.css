@@ -1,0 +1,482 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@font-face {
+  font-family: "Butter Squishy";
+  src: url("./assets/fonts/ButterSquishy.otf") format("opentype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: "Poppins", Helvetica, sans-serif;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Butter Squishy", "Poppins", sans-serif;
+    letter-spacing: 0.02em;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-default);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+}
+
+.font-gellix {
+  font-family: "Poppins", Helvetica, sans-serif;
+}
+
+.font-nautical {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  letter-spacing: 0.025em;
+}
+
+.op-hud-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(16, 36, 66, 0.28) 48%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  border: 1px solid var(--hud-border);
+  color: var(--hud-text);
+  backdrop-filter: blur(26px) saturate(185%) brightness(1.06);
+  -webkit-backdrop-filter: blur(26px) saturate(185%) brightness(1.06);
+  box-shadow: var(--op-hud-shadow);
+}
+
+.op-hud-chip {
+  background: var(--hud-chip-bg);
+  border: 1px solid var(--hud-border);
+  color: var(--hud-text);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.op-world-label {
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Amplitude Type Scale */
+.type-title-xxl {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 4.5vw, 4rem);
+  line-height: 1.09;
+  letter-spacing: 0.02em;
+}
+
+.type-title-xl {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 3.6vw, 3.5rem);
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+}
+
+.type-title-l {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.75rem, 2.8vw, 2.75rem);
+  line-height: 1.09;
+  letter-spacing: 0.02em;
+}
+
+.type-title-m {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.5rem, 2.2vw, 2.25rem);
+  line-height: 1.11;
+  letter-spacing: 0.015em;
+}
+
+.type-title-s {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.11;
+  letter-spacing: 0.015em;
+}
+
+.type-title-xs {
+  font-family: "Butter Squishy", "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 1.375rem;
+  line-height: 1.1;
+  letter-spacing: 0.015em;
+}
+
+.type-eyebrow-m {
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.type-eyebrow-s {
+  font-weight: 700;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.type-text-xl {
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.type-text-l {
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.33;
+}
+
+.type-text-m {
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.375;
+}
+
+.type-text-s {
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.36;
+}
+
+.type-text-xs {
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.33;
+}
+
+.type-text-xxs {
+  font-weight: 700;
+  font-size: 0.625rem;
+  line-height: 1.3;
+}
+
+/* Amplitude subtle dot matrix backdrop */
+.amp-dot-grid {
+  background-image: radial-gradient(
+    var(--border-default) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}
+
+/* Subtle custom scrollbars */
+.amp-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.amp-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.amp-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--border-default);
+  border-radius: var(--radius-full);
+}
+
+.amp-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: var(--border-strong);
+}
+
+/* Accessible range slider matching Amplitude tokens */
+.amp-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--border-default);
+  outline: none;
+}
+
+.amp-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background: var(--amp-blue);
+  border: 2px solid var(--amp-white);
+  box-shadow: var(--shadow-xs);
+  cursor: pointer;
+  transition: transform 140ms ease;
+}
+
+.amp-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+.amp-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background: var(--amp-blue);
+  border: 2px solid var(--amp-white);
+  box-shadow: var(--shadow-xs);
+  cursor: pointer;
+}
+
+@keyframes ampFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.amp-animate-in {
+  animation: ampFadeIn 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ampSlideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.amp-drawer-in {
+  animation: ampSlideInRight 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ampSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.amp-spin {
+  animation: ampSpin 0.8s linear infinite;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes scenicDrift {
+  0% {
+    transform: scale(1.04) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.11) translate3d(-1.4%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.04) translate3d(0%, 0%, 0);
+  }
+}
+
+.scenic-drift {
+  animation: scenicDrift 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* ─── Premium Crystal Liquid-Glass & Micro-Interaction Motion Kit ─────── */
+.lp-glass {
+  backdrop-filter: blur(28px) saturate(185%) brightness(1.05);
+  -webkit-backdrop-filter: blur(28px) saturate(185%) brightness(1.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.lp-crystal-card {
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.025) 45%,
+    rgba(255, 255, 255, 0.055) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%) brightness(1.06);
+  -webkit-backdrop-filter: blur(24px) saturate(180%) brightness(1.06);
+}
+
+.lp-card-lift {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 240ms ease,
+    background-color 220ms ease;
+  will-change: transform;
+}
+
+.lp-card-lift:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-glow-gold);
+}
+
+.lp-card-lift:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+.lp-glow-btn {
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-glow-crimson);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 200ms ease,
+    filter 180ms ease;
+}
+
+.lp-glow-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.28) 50%, transparent 78%);
+  transform: translateX(-120%);
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.lp-glow-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+
+.lp-glow-btn:hover:not(:disabled)::after {
+  transform: translateX(120%);
+}
+
+.lp-glow-btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.97);
+}
+
+@keyframes lpShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.lp-progress-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.lp-progress-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+  animation: lpShimmer 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes lpRiseIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.lp-stagger {
+  opacity: 0;
+  animation: lpRiseIn 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.lp-stagger-1 { animation-delay: 40ms; }
+.lp-stagger-2 { animation-delay: 100ms; }
+.lp-stagger-3 { animation-delay: 160ms; }
+.lp-stagger-4 { animation-delay: 220ms; }
+.lp-stagger-5 { animation-delay: 280ms; }
+.lp-stagger-6 { animation-delay: 340ms; }
+
+@keyframes lpPulseDot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(247, 209, 112, 0.65);
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.92;
+    box-shadow: 0 0 0 6px rgba(247, 209, 112, 0);
+  }
+}
+
+.lp-pulse-dot {
+  animation: lpPulseDot 2.1s ease-in-out infinite;
+}
+
+@keyframes lpPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.22); }
+  100% { transform: scale(1); }
+}
+
+.lp-pop {
+  animation: lpPop 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes lpHeroFloat {
+  0% { transform: scale(1.02) translate3d(0%, 0%, 0); }
+  50% { transform: scale(1.07) translate3d(-0.8%, -0.5%, 0); }
+  100% { transform: scale(1.02) translate3d(0%, 0%, 0); }
+}
+
+.lp-hero-kenburns {
+  animation: lpHeroFloat 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scenic-drift,
+  .lp-hero-kenburns,
+  .lp-pulse-dot,
+  .lp-progress-shimmer::after {
+    animation: none;
+  }
+  .lp-stagger {
+    opacity: 1;
+    animation: none;
+  }
+  .lp-card-lift:hover,
+  .lp-glow-btn:hover:not(:disabled) {
+    transform: none;
+  }
+}

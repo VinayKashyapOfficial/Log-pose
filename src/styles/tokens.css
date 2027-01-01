@@ -1,0 +1,121 @@
+/*
+ * Permanent Oceanic Glass Dark Mode — Customized Log Pose Design System.
+ * Deep moonlit sapphire ocean, frosted translucent glass panels, antique gold
+ * seals, crisp ivory ink, and lively spring-driven motion cues.
+ */
+
+:root {
+  /* Core Brand & Oceanic Palette */
+  --amp-blue: #4083FF;
+  --amp-blue-on-dark: #58A6FF;
+  --amp-black: #000000;
+  --amp-white: #FFFFFF;
+
+  /* Secondary Accents — Non-text intentional accents only */
+  --amp-dark-blue: #0A1D3D;
+  --amp-lilac: #7B8FFF;
+  --amp-violet: #A373FF;
+  --amp-pink: #FF7D78;
+  --amp-red: #E53E49;
+
+  /* Gray Scale */
+  --amp-gray-100: #050B16;
+  --amp-gray-90: #0D192B;
+  --amp-gray-80: #182942;
+  --amp-gray-70: #263C5C;
+  --amp-gray-60: #556C8C;
+  --amp-gray-50: #7B92B0;
+  --amp-gray-40: #9EB2CB;
+  --amp-gray-30: #C4D2E4;
+  --amp-gray-20: #DCE5F0;
+  --amp-gray-10: #F2F6FA;
+
+  /* One Piece Nautical Dark Glass Tokens */
+  --op-parchment: #F6EFE0;
+  --op-parchment-deep: #E5D7B8;
+  --op-ink: #121A26;
+  --op-ink-soft: #434E63;
+  --op-gold: #E4B24A;
+  --op-gold-bright: #F7D170;
+  --op-gold-deep: #A6751E;
+  --op-crimson: #D1343C;
+  --op-crimson-deep: #961F27;
+  --op-ocean-deep: #051629;
+  --op-ocean-mid: #0F375B;
+  --op-ocean-bright: #46B5EB;
+  --op-navy-glass: rgba(12, 26, 48, 0.36);
+  --op-parchment-glass: rgba(12, 26, 48, 0.44);
+  --op-border-gold: rgba(247, 209, 112, 0.42);
+  --op-border-light: rgba(220, 238, 255, 0.22);
+  --op-hud-shadow: 0 20px 50px rgba(0, 6, 18, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 1px 0 0 rgba(255, 255, 255, 0.12);
+
+  /* Semantic Crystal Frosted-Glass Surfaces */
+  --bg-page: #040A16;
+  --bg-surface: rgba(16, 34, 62, 0.24);
+  --bg-elevated: rgba(18, 38, 68, 0.3);
+  --bg-hover: rgba(255, 255, 255, 0.11);
+  --bg-sidebar: rgba(7, 17, 34, 0.4);
+  --bg-overlay: rgba(2, 7, 16, 0.62);
+
+  --bg-accent: rgba(209, 52, 60, 0.88);
+  --bg-accent-hover: rgba(229, 67, 75, 0.94);
+  --bg-accent-soft: rgba(244, 200, 97, 0.18);
+  --bg-accent-softer: rgba(255, 255, 255, 0.06);
+  --bg-inverse: rgba(246, 239, 224, 0.92);
+
+  --text-primary: #F8F3E8;
+  --text-secondary: #D4E1F0;
+  --text-muted: #A1B7D1;
+  --text-disabled: #5D7494;
+  --text-inverse: #0B1524;
+  --text-link: #F7D170;
+  --text-link-on-inverse: #9E6D18;
+
+  --border-default: rgba(220, 238, 255, 0.17);
+  --border-subtle: rgba(220, 238, 255, 0.1);
+  --border-strong: rgba(247, 209, 112, 0.56);
+  --divider: rgba(220, 238, 255, 0.14);
+
+  --btn-secondary-bg: rgba(255, 255, 255, 0.08);
+  --btn-secondary-text: #F8F3E8;
+  --btn-secondary-border: rgba(220, 238, 255, 0.24);
+  --btn-secondary-hover: rgba(255, 255, 255, 0.16);
+  --btn-tertiary-text: #F7D170;
+  --btn-tertiary-hover: rgba(244, 200, 97, 0.15);
+  --btn-tertiary-alt-text: #EBF2FA;
+  --btn-tertiary-alt-hover: rgba(255, 255, 255, 0.12);
+
+  --dot-canon: #F7D170;
+  --dot-mixed: #8FA3FF;
+  --dot-filler: #7187A4;
+  --dot-movie: #5AC8FA;
+  --dot-special: #BA96FF;
+  --dot-alert: #FF9485;
+  --dot-danger: #F04452;
+
+  --shadow-xs: 0 8px 24px rgba(0, 6, 18, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 1px 0 0 rgba(255, 255, 255, 0.09);
+  --shadow-sm: 0 14px 36px rgba(0, 6, 18, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 1px 0 0 rgba(255, 255, 255, 0.12);
+  --shadow-md: 0 24px 60px rgba(0, 6, 18, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 1px 0 0 rgba(255, 255, 255, 0.14);
+  --shadow-glow-gold: 0 18px 42px rgba(0, 8, 22, 0.44), 0 0 26px rgba(244, 200, 97, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.34), inset 1px 0 0 rgba(255, 255, 255, 0.16);
+  --shadow-glow-crimson: 0 10px 26px rgba(209, 52, 60, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --focus-ring: 0 0 0 3px rgba(244, 200, 97, 0.36);
+
+  /* HUD Surfaces (Unified Deep Moonlit Glass) */
+  --hud-bg: var(--op-navy-glass);
+  --hud-bg-solid: #0D1D34;
+  --hud-border: var(--op-border-gold);
+  --hud-text: #F6EFE0;
+  --hud-muted: #A9BDD6;
+  --hud-chip-bg: rgba(186, 224, 255, 0.09);
+  --hud-accent: #F7D170;
+  --hud-gold: #F7D170;
+
+  color-scheme: dark;
+}

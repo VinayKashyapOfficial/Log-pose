@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071B36"/>
+      <stop offset="40%" stop-color="#113F70"/>
+      <stop offset="76%" stop-color="#226FA6"/>
+      <stop offset="100%" stop-color="#48A6D1"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#FFE9A8" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#76D2EE" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#1F6CA0" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#071B36" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A9AD0"/>
+      <stop offset="22%" stop-color="#1C77AD"/>
+      <stop offset="56%" stop-color="#0F4E7E"/>
+      <stop offset="100%" stop-color="#072847"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF0BA" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#85DCF2" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#072847" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4ECFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#2A6EA0" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Twilight-Azure One Piece Sky -->
+  <rect width="1600" height="440" fill="url(#sky)"/>
+  <rect width="1600" height="520" fill="url(#sunGlow)"/>
+
+  <!-- Stars -->
+  <g fill="#F6FAFF" opacity="0.72">
+    <circle cx="130" cy="90" r="1.9"/><circle cx="290" cy="58" r="1.5"/><circle cx="460" cy="130" r="2.1"/>
+    <circle cx="630" cy="72" r="1.6"/><circle cx="770" cy="112" r="1.3"/><circle cx="980" cy="65" r="2"/>
+    <circle cx="1160" cy="105" r="1.5"/><circle cx="1330" cy="62" r="1.9"/><circle cx="1490" cy="128" r="1.6"/>
+    <circle cx="215" cy="195" r="1.4"/><circle cx="520" cy="185" r="1.5"/><circle cx="1060" cy="175" r="1.5"/>
+    <circle cx="1410" cy="200" r="1.8"/><circle cx="860" cy="48" r="1.6"/><circle cx="380" cy="78" r="1.2"/>
+  </g>
+
+  <!-- Bright Cumulus Clouds -->
+  <path d="M-40 415 Q90 295 220 355 Q335 268 495 362 Q615 318 725 415 Z" fill="url(#cloud)"/>
+  <path d="M890 418 Q1030 290 1185 352 Q1320 250 1485 350 Q1570 322 1650 418 Z" fill="url(#cloud)"/>
+
+  <!-- Luminous Horizon Moon / Sun Orb -->
+  <circle cx="800" cy="410" r="120" fill="#FFE8B0" opacity="0.28"/>
+  <circle cx="800" cy="410" r="62" fill="#FFF4CF" opacity="0.72"/>
+
+  <!-- Distant Grand Line Island Silhouettes -->
+  <path d="M1080 415 Q1155 368 1225 382 Q1280 352 1360 415 Z" fill="#13426B" opacity="0.65"/>
+  <path d="M210 415 Q275 378 345 390 Q405 368 470 415 Z" fill="#13426B" opacity="0.58"/>
+
+  <!-- Expansive Crisp Turquoise-to-Sapphire Open Sea -->
+  <rect y="410" width="1600" height="490" fill="url(#sea)"/>
+
+  <!-- Glowing Ocean Reflection Path -->
+  <path d="M590 410 L1010 410 L1180 900 L420 900 Z" fill="url(#shimmer)" opacity="0.78"/>
+
+  <!-- Clear Layered Rolling Sea Waves & White Sea Foam Crests -->
+  <path d="M0 442 Q210 422 420 442 T840 440 T1260 444 T1600 438 L1600 468 L0 468 Z" fill="#52C5EB" opacity="0.46"/>
+  <path d="M0 486 Q240 462 480 488 T960 482 T1440 490 T1600 482 L1600 520 L0 520 Z" fill="#39A7D6" opacity="0.42"/>
+  <path d="M0 544 Q280 512 560 548 T1120 538 T1600 554 L1600 595 L0 595 Z" fill="#2382B8" opacity="0.48"/>
+  <path d="M0 618 Q320 578 640 622 T1280 610 T1600 628 L1600 680 L0 680 Z" fill="#166094" opacity="0.54"/>
+  <path d="M0 706 Q360 662 720 712 T1440 698 T1600 720 L1600 785 L0 785 Z" fill="#0E4470" opacity="0.62"/>
+  <path d="M0 808 Q400 762 800 812 T1600 798 L1600 900 L0 900 Z" fill="#082744" opacity="0.72"/>
+
+  <!-- Crisp Stylized Anime White Wave Foam Lines -->
+  <g fill="none" stroke="#E8FAFF" stroke-linecap="round" opacity="0.42">
+    <path d="M60 478 Q170 468 280 478" stroke-width="3.5"/>
+    <path d="M1240 484 Q1370 472 1500 484" stroke-width="3.5"/>
+    <path d="M160 562 Q290 546 430 562" stroke-width="4"/>
+    <path d="M1080 570 Q1220 554 1360 570" stroke-width="4"/>
+    <path d="M80 658 Q230 638 390 658" stroke-width="4.5"/>
+    <path d="M1190 664 Q1350 644 1520 664" stroke-width="4.5"/>
+    <path d="M240 760 Q400 738 560 760" stroke-width="5"/>
+    <path d="M1040 768 Q1210 746 1380 768" stroke-width="5"/>
+  </g>
+
+  <!-- Sparkling Moonlight Reflection Bars -->
+  <g fill="#FFF0BA" opacity="0.68">
+    <rect x="690" y="424" width="220" height="6" rx="3"/>
+    <rect x="645" y="446" width="310" height="5.5" rx="2.75" opacity="0.88"/>
+    <rect x="705" y="472" width="190" height="5" rx="2.5" opacity="0.78"/>
+    <rect x="625" y="502" width="350" height="6" rx="3" opacity="0.68"/>
+    <rect x="680" y="540" width="240" height="5" rx="2.5" opacity="0.55"/>
+    <rect x="595" y="588" width="410" height="6" rx="3" opacity="0.44"/>
+    <rect x="665" y="644" width="270" height="5" rx="2.5" opacity="0.34"/>
+    <rect x="560" y="708" width="480" height="5" rx="2.5" opacity="0.24"/>
+    <rect x="635" y="778" width="330" height="4.5" rx="2.25" opacity="0.18"/>
+  </g>
+</svg>
